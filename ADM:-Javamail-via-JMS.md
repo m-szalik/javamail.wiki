@@ -12,6 +12,10 @@ There is also an EJB module that takes messaes from __jms/mailQueue__ and sends 
 1. Create ***javaMail Session*** jndi resource 
 1. Configure it for your real smtp server
 1. Change ***Transport Protocol*** of your new configured mail/Session to ***smtpjms***
-1. Add properties to your mail/Session as follows:
-   * aaa
-   * bbb
+1. Optional: Add properties to your mail/Session (there are defaults as below):
+```
+mail.smtpjms.dstProtocol = smtp 					# destination protocol
+mail.smtpjms.validateFrom = true					# check or not if FROM is set
+mail.smtpjms.jmsQueue = jms/mailQueue					# JMS Queue to store emails - must be jms/mailQueue
+mail.smtpjms.jmsQueueConnectionFactory = jms/queueConnectionFactory	# JMS connection factory 
+```
