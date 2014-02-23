@@ -11,7 +11,8 @@ There is also an EJB module that takes messaes from __jms/mailQueue__ and sends 
 1. Create javax.jms.QueueConnectionFactory if necessary
 1. Create ***javaMail Session*** jndi resource 
 1. Configure it for your real smtp server
-1. Change ***Transport Protocol*** of your new configured mail/Session to ***smtpjms***
+1. Set ***Transport Protocol*** of your new configured mail/Session to ***smtpjms***
+1. Set ***Transport Protocol Class*** of your new configured mail/Session to ***org.jsoftware.javamail.SmtpJmsTransport***
 1. Deploy EJB module ***javamail-jms2javamail.jar***
 1. Optional: Add properties to your mail/Session (there are defaults as below):
 ```
