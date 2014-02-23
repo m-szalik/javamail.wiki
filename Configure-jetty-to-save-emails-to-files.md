@@ -23,7 +23,7 @@
 </Configure>
 ```
 
-### Using maven-jetty-plugin add _org.jsoftware:javamail-file-transport_ as jetty dependency
+### Using maven-jetty-plugin add _javamail-file-transport_ as jetty dependency
 ```xml
 <plugin>
 	<groupId>org.eclipse.jetty</groupId>
@@ -31,7 +31,7 @@
 	<version>9.0.3.v20130506</version>
 	<configuration>
 		<webApp>
-			<jettyEnvXml>jetty/env.xml</jettyEnvXml>
+			<jettyEnvXml>env.xml</jettyEnvXml>
 			<contextPath>/webapp</contextPath>
 		</webApp>
 	</configuration>
