@@ -5,7 +5,7 @@ There is also an EJB module that takes messaes from __jms/mailQueue__ and sends 
 ![Diagram](https://raw.github.com/m-szalik/javamail/master/docs/javamail-jms.png)
 
 ## How to configure?
-1. Add javamail-jms-transport.jar to your server lib directory
+1. Add ***javamail-jms-transport.jar*** to your server lib directory
 1. Restart the server
 1. Create jms queue named: ***jsm/mailQueue***
 1. Create javax.jms.QueueConnectionFactory if necessary
@@ -19,3 +19,4 @@ mail.smtpjms.validateFrom = true					# check or not if FROM is set
 mail.smtpjms.jmsQueue = jms/mailQueue					# JMS Queue to store emails - must be jms/mailQueue
 mail.smtpjms.jmsQueueConnectionFactory = jms/queueConnectionFactory	# JMS connection factory 
 ```
+1. Deploy EJB module ***javamail-jms2javamail.jar***
