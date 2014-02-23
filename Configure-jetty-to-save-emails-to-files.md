@@ -1,5 +1,3 @@
-## Configure jetty to save emails to files
-
 ### Jetty environment descriptor (env.xml)
 ```xml
 <?xml version="1.0"?>
@@ -23,4 +21,26 @@
     </New>
 
 </Configure>
+```
+
+### Using maven-jetty-plugin add _org.jsoftware:javamail-file-transport_ as jetty dependency
+```xml
+<plugin>
+	<groupId>org.eclipse.jetty</groupId>
+	<artifactId>jetty-maven-plugin</artifactId>
+	<version>9.0.3.v20130506</version>
+	<configuration>
+		<webApp>
+			<jettyEnvXml>jetty/env.xml</jettyEnvXml>
+			<contextPath>/webapp</contextPath>
+		</webApp>
+	</configuration>
+	<dependencies>
+		<dependency>
+		   	<groupId>org.jsoftware</groupId>
+			<artifactId>javamail-file-transport</artifactId>
+			<version>1.5.0</version>
+		</dependency>
+	</dependencies>
+</plugin>
 ```
