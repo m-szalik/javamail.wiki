@@ -44,3 +44,11 @@
 	</dependencies>
 </plugin>
 ```
+### Add resource-ref (web.xml)
+```xml
+<resource-ref>
+   <res-ref-name>mail/Session</res-ref-name>
+   <res-type>javax.mail.Session</res-type>
+   <res-auth>Container</res-auth>
+</resource-ref>
+```
