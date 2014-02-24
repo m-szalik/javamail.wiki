@@ -21,8 +21,17 @@
 
 </Configure>
 ```
-****
-**Using maven-jetty-plugin add `javamail-file-transport` as jetty dependency**
+***
+**Add `resource-ref` (web.xml)**
+```xml
+<resource-ref>
+   <res-ref-name>mail/Session</res-ref-name>
+   <res-type>javax.mail.Session</res-type>
+   <res-auth>Container</res-auth>
+</resource-ref>
+```
+***
+**If used as maven-jetty-plugin add `javamail-file-transport` as jetty dependency (pom.xml)**
 ```xml
 <plugin>
 	<groupId>org.eclipse.jetty</groupId>
@@ -42,13 +51,4 @@
 		</dependency>
 	</dependencies>
 </plugin>
-```
-***
-**Add `resource-ref` (web.xml)**
-```xml
-<resource-ref>
-   <res-ref-name>mail/Session</res-ref-name>
-   <res-type>javax.mail.Session</res-type>
-   <res-auth>Container</res-auth>
-</resource-ref>
 ```
