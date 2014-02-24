@@ -5,7 +5,7 @@
 1. Change output folder in **mail/Session** resource definition
 
 ***
-** Context file example: **
+**Context file example:**
 ```xml
 <?xml version='1.0' encoding='utf-8'?>
 <Context path="/yourApp" docBase="yourApp.war">
@@ -14,5 +14,5 @@
     />
 </Context>
 ```
-
+***
 For more information see [Tomcat's configuration guide](http://tomcat.apache.org/tomcat-8.0-doc/jndi-resources-howto.html#JavaMail_Sessions)
