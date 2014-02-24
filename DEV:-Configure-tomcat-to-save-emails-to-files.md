@@ -2,7 +2,7 @@
 1. Add **javamail-file-transport.jar** to tomcat/lib directory
 1. Add **mail/Session** resources to application context (see below)
 1. Check if you have required `resource-ref` entry in **web.xml**
-
+1. Change output folder in **mail/Session** resource definition
 
 ***
 ** Context file example: **
@@ -10,8 +10,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Context path="/yourApp" docBase="yourApp.war">
     <Resource   name="mail/Session" auth="Container" type="javax.mail.Session" 
-                mail.transport.protocol="smtpfile" mail.smtpfile.path="/tmp/emails-folder" 
-                mail.debug="true" mail.smtp.host="abc.com"
+                mail.transport.protocol="smtpfile" mail.smtpfile.path="/tmp/emails-folder"                 
     />
 </Context>
 ```
