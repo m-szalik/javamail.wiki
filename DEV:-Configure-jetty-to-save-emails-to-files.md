@@ -1,9 +1,8 @@
-### Jetty environment descriptor (env.xml)
+**Jetty environment descriptor (env.xml)**
 ```xml
 <?xml version="1.0"?>
 <!DOCTYPE Configure PUBLIC "-//Mort Bay Consulting//DTD Configure//EN" "http://jetty.mortbay.org/configure.dtd">
 <Configure id="wac" class="org.eclipse.jetty.webapp.WebAppContext">
-
     <!-- JavaMail session : configuring mock provider - see dependecy org.jsoftware:javamail-file-transport  -->	 
     <New id="mail" class="org.eclipse.jetty.plus.jndi.Resource">
      	<Arg><Ref id="wac"/></Arg>
@@ -22,8 +21,8 @@
 
 </Configure>
 ```
-
-### Using maven-jetty-plugin add _javamail-file-transport_ as jetty dependency
+****
+**Using maven-jetty-plugin add `javamail-file-transport` as jetty dependency**
 ```xml
 <plugin>
 	<groupId>org.eclipse.jetty</groupId>
@@ -44,7 +43,8 @@
 	</dependencies>
 </plugin>
 ```
-### Add resource-ref (web.xml)
+***
+**Add `resource-ref` (web.xml)**
 ```xml
 <resource-ref>
    <res-ref-name>mail/Session</res-ref-name>
