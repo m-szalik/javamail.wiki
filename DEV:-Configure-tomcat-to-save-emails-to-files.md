@@ -1,5 +1,19 @@
 1. Add **JavaMail API** (javax.mail.jar) to tomcat/lib directory if necessary. [Download page](https://java.net/projects/javamail/pages/Home)
 1. Add **javamail-file-transport.jar** to tomcat/lib directory
-1. Configure mail/Session - TODO example
+1. Add **mail/Session** resources to application context (see below)
+1. Check if you have required `resource-ref` entry in **web.xml**
+
+
+***
+** Context file example: **
+```xml
+<?xml version='1.0' encoding='utf-8'?>
+<Context path="/yourApp" docBase="yourApp.war">
+    <Resource   name="mail/Session" auth="Container" type="javax.mail.Session" 
+                mail.transport.protocol="smtpfile" mail.smtpfile.path="/tmp/emails-folder" 
+                mail.debug="true" mail.smtp.host="abc.com"
+    />
+</Context>
+```
 
 For more information see [Tomcat's configuration guide](http://tomcat.apache.org/tomcat-8.0-doc/jndi-resources-howto.html#JavaMail_Sessions)
