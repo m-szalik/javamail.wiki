@@ -15,4 +15,14 @@
 </Context>
 ```
 ***
+**Add `resource-ref` to web.xml:**
+```xml
+<resource-ref>
+   <res-ref-name>mail/Session</res-ref-name>
+   <res-type>javax.mail.Session</res-type>
+   <res-auth>Container</res-auth>
+</resource-ref>
+```
+
+***
 For more information see [Tomcat's configuration guide](http://tomcat.apache.org/tomcat-8.0-doc/jndi-resources-howto.html#JavaMail_Sessions)
