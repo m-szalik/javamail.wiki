@@ -5,6 +5,7 @@
  * No need to send emails for existing email accounts
  * No risk of sending emails from developer's machines
  * Emails are stored on your disk instead of sent via smtp
+
 ![](https://raw.github.com/m-szalik/javamail/master/docs/javamail-introduction-dev.png)
 
 [More](https://github.com/m-szalik/javamail/wiki/DEV:-What-is-javamail-file-transport%3F)
