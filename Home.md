@@ -8,6 +8,15 @@
 
 ![](https://raw.github.com/m-szalik/javamail/master/docs/javamail-introduction-dev.png)
 
+##### You can choose Transport from:
+name | transport class | transport description
+----|------|----
+filetxt | org.jsoftware.javamail.FileTxtTransport | Emails saved to files in text format (only headers, and text parts) 
+filemsg | org.jsoftware.javamail.FileMsgTransport  | Emails saved to files in mbox format
+nop | org.jsoftware.javamail.NopTransport  | No file is created, only message in logs.
+
+Set default transport in definition of your **javax.mail.Session** (property **mail.transport.protocol**).
+
 [More](https://github.com/m-szalik/javamail/wiki/DEV:-What-is-javamail-file-transport%3F)
 
 ****
