@@ -1,5 +1,5 @@
 ## JavaMail extensions project is divided to two parts: 
-#### Version
+### Version
 Current version is **1.5.1**
 ```xml
 	<dependency>
@@ -8,7 +8,7 @@ Current version is **1.5.1**
 		<version>1.5.1</version>
 	</dependency>
 ```
-#### For developers
+### For developers
  * No need to configure SMTP server
  * No need to send emails for existing email accounts
  * No risk of sending emails from developer's machines
@@ -28,7 +28,7 @@ Set default transport in definition of your **javax.mail.Session** (property **m
 [More](https://github.com/m-szalik/javamail/wiki/DEV:-What-is-javamail-file-transport%3F)
 
 ****
-#### For administrators
+### For administrators
  * Speed up your application and reduce delays while sending emails from your application (application is not waiting for SMTP server)
  * Email delivery warranty if your _mailQueue_ is configured to be persistent
 ![](https://raw.github.com/m-szalik/javamail/master/docs/javamail-introduction-admin.png)
