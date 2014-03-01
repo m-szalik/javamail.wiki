@@ -15,9 +15,8 @@
     />
 </Context>
 ```
-**mail.transport.protocol** = default transport
-
-**mail.files.path** = where to save files
+* **mail.transport.protocol** = default transport
+* **mail.files.path** = where to save files
 
 ***
 **Add `resource-ref` to web.xml:**
