@@ -27,7 +27,7 @@ nop | org.jsoftware.javamail.NopTransport  | No file is created, only message in
 
 Set default transport in definition of your **javax.mail.Session** (property **mail.transport.protocol**).
 
-[More](https://github.com/m-szalik/javamail/wiki/DEV:-What-is-javamail-file-transport%3F)
+[More / configuration](https://github.com/m-szalik/javamail/wiki/DEV:-What-is-javamail-file-transport%3F)
 
 ****
 ### For administrators
@@ -40,8 +40,7 @@ Set default transport in definition of your **javax.mail.Session** (property **m
 
 #### Download
 http://oss.sonatype.org/content/groups/public/org/jsoftware/javamail
-
-You need:
+You need to download:
  * **javamail-jms-transport** = extension which saves messages in JMS queue.
  * **javamail-jms2javamail** = ejb module which receives messages from JMS queue and sends them via SMTP.
 
