@@ -36,7 +36,7 @@ Set default transport in definition of your **javax.mail.Session** (property **m
 ##### Download
 http://oss.sonatype.org/content/groups/public/org/jsoftware/javamail
 
-##### Sub project contains:
+You need:
  * **javamail-jms-transport** = extension which saves messages in JMS queue.
  * **javamail-jms2javamail** = ejb module which receives messages from JMS queue and sends them via SMTP.
 
