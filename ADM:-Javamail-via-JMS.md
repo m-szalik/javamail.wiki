@@ -4,6 +4,9 @@ This extension add special mail transport named **smtpjms**. This transport save
 There is also an EJB module that takes messaes from __jms/mailQueue__ and sends them via real smtp server (configured in javax.mail.Session on your application server).
 ![Diagram](https://raw.github.com/m-szalik/javamail/master/docs/javamail-jms.png)
 
+## Download
+http://oss.sonatype.org/content/groups/public/org/jsoftware/javamail
+
 ## How to configure?
 1. Add **javamail-jms-transport.jar** to your server lib directory
 1. Restart the server
