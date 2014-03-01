@@ -34,7 +34,7 @@ Set default transport in definition of your **javax.mail.Session** (property **m
 [More / configuration](https://github.com/m-szalik/javamail/wiki/DEV:-What-is-javamail-file-transport%3F)
 
 ****
-### For administrators
+### For administrators / production servers
 #### Features
  * Speed up your application and reduce delays while sending emails from your application (application is not waiting for SMTP server)
  * Email delivery warranty if your _mailQueue_ is configured to be persistent
