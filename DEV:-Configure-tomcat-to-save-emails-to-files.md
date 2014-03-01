@@ -16,6 +16,7 @@
 </Context>
 ```
 **mail.transport.protocol** = default transport
+
 **mail.files.path** = where to save files
 
 ***
