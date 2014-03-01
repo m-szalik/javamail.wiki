@@ -9,11 +9,13 @@ Current version is **1.5.1**
 	</dependency>
 ```
 ### For developers
+#### Features
  * No need to configure SMTP server
  * No need to send emails for existing email accounts
  * No risk of sending emails from developer's machines
  * Emails are stored on your disk instead of sent via smtp
 
+#### How does it work
 ![](https://raw.github.com/m-szalik/javamail/master/docs/javamail-introduction-dev.png)
 
 ##### You can choose Transport from:
@@ -29,11 +31,14 @@ Set default transport in definition of your **javax.mail.Session** (property **m
 
 ****
 ### For administrators
+#### Features
  * Speed up your application and reduce delays while sending emails from your application (application is not waiting for SMTP server)
  * Email delivery warranty if your _mailQueue_ is configured to be persistent
+
+#### How does it work
 ![](https://raw.github.com/m-szalik/javamail/master/docs/javamail-introduction-admin.png)
 
-##### Download
+#### Download
 http://oss.sonatype.org/content/groups/public/org/jsoftware/javamail
 
 You need:
