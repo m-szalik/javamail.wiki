@@ -19,8 +19,8 @@ http://oss.sonatype.org/content/groups/public/org/jsoftware/javamail
 1. Deploy EJB module **javamail-jms2javamail.jar**
 1. Optional: Add properties to your mail/Session (there are defaults as below):
 ```
-mail.smtpjms.dstProtocol = smtp 					# destination protocol
-mail.smtpjms.validateFrom = true					# check or not if FROM is set
-mail.smtpjms.jmsQueue = jms/mailQueue					# JMS Queue to store emails - must be jms/mailQueue
-mail.smtpjms.jmsQueueConnectionFactory = jms/queueConnectionFactory	# JMS connection factory 
+mail.smtpjms.dstProtocol = smtp 							# destination protocol
+mail.smtpjms.validateFrom = true							# check or not if FROM is set
+mail.smtpjms.jmsQueue = jms/mailQueue							# JMS Queue to store emails - must be jms/mailQueue
+mail.smtpjms.jmsQueueConnectionFactory = jms/queueConnectionFactory			# JMS connection factory 
 ```
