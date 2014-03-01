@@ -10,10 +10,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Context path="/yourApp" docBase="yourApp.war">
     <Resource   name="mail/Session" auth="Container" type="javax.mail.Session" 
-                mail.transport.protocol="smtpfile" mail.smtpfile.path="/tmp/emails-folder"                 
+                mail.transport.protocol="filetxt" 
+                mail.files.path="/tmp/emails-folder"                 
     />
 </Context>
 ```
+**mail.transport.protocol** = default transport
+**mail.files.path** = where to save files
+
 ***
 **Add `resource-ref` to web.xml:**
 ```xml
