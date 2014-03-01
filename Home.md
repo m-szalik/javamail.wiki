@@ -33,7 +33,10 @@ Set default transport in definition of your **javax.mail.Session** (property **m
  * Email delivery warranty if your _mailQueue_ is configured to be persistent
 ![](https://raw.github.com/m-szalik/javamail/master/docs/javamail-introduction-admin.png)
 
-Sub project contains:
+##### Download
+http://oss.sonatype.org/content/groups/public/org/jsoftware/javamail
+
+##### Sub project contains:
  * **javamail-jms-transport** = extension which saves messages in JMS queue.
  * **javamail-jms2javamail** = ejb module which receives messages from JMS queue and sends them via SMTP.
 
