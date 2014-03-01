@@ -21,6 +21,6 @@ http://oss.sonatype.org/content/groups/public/org/jsoftware/javamail
 ```
 mail.smtpjms.dstProtocol = smtp 							# destination protocol
 mail.smtpjms.validateFrom = true							# check or not if FROM is set
-mail.smtpjms.jmsQueue = jms/mailQueue							# JMS Queue to store emails - must be jms/mailQueue
-mail.smtpjms.jmsQueueConnectionFactory = jms/queueConnectionFactory			# JMS connection factory 
+mail.smtpjms.jmsQueue = jms/mailQueue						# JMS Queue to store emails - must be jms/mailQueue
+mail.smtpjms.jmsQueueConnectionFactory = jms/queueConnectionFactory	# JMS connection factory 
 ```
