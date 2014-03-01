@@ -1,7 +1,13 @@
 ## JavaMail extensions project is divided to two parts: 
 #### Version
 Current version is **1.5.1**
-
+```xml
+	<dependency>
+	   	<groupId>org.jsoftware</groupId>
+		<artifactId>javamail-file-transport</artifactId>
+		<version>1.5.1</version>
+	</dependency>
+```
 #### For developers
  * No need to configure SMTP server
  * No need to send emails for existing email accounts
