@@ -1,4 +1,8 @@
-## JavaMail extensions project is divided to two parts: 
+## JavaMail extensions project: 
+JavaMail extensions project contains two project
+* [for developers]() - allows to save emails to files
+* [for production]() - speeds up email sending process
+
 ### Version
 Current version is **1.5.1**
 ```xml
