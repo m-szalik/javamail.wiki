@@ -11,8 +11,8 @@
        		<New class="org.eclipse.jetty.jndi.factories.MailSessionReference">
          		<Set name="properties">
            			<New class="java.util.Properties">
-           			    <Put name="mail.transport.protocol">smtpfile</Put><!-- default tramsport is smtpfile -->
-            			    <Put name="mail.smtpfile.path">target/email-messages</Put><!-- emails output folder -->
+           			    <Put name="mail.transport.protocol">txtfile</Put><!-- default tramsport set to "txtfile" -->
+            			    <Put name="mail.files.path">target/email-messages</Put><!-- emails output folder -->
            			</New>
           		</Set>
        		</New>
@@ -20,6 +20,9 @@
     </New>
 </Configure>
 ```
+* **mail.transport.protocol** = default transport
+* **mail.files.path** = where to save files
+
 ***
 **Add `resource-ref` (web.xml)**
 ```xml
@@ -46,7 +49,7 @@
 		<dependency>
 		   	<groupId>org.jsoftware</groupId>
 			<artifactId>javamail-file-transport</artifactId>
-			<version>1.5.0</version>
+			<version>1.5.1</version>
 		</dependency>
 	</dependencies>
 </plugin>
