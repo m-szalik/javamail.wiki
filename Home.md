@@ -1,7 +1,7 @@
 ## JavaMail extensions project: 
 ### JavaMail extensions project contains two sub-projects
-* [for developers](#wiki-for-developers) - allows to save emails to files
-* [for production servers](#wiki-for-administrators--production-servers) - speeds up email sending process
+* [for developers](#wiki-project-for-developers) - allows to save emails to files
+* [for production servers](#wiki-project-for-administrators--production-servers) - speeds up email sending process
 
 ### Version
 Current version is **1.5.1**
