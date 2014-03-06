@@ -51,3 +51,5 @@ You need to download:
 
 [More](https://github.com/m-szalik/javamail/wiki/ADM:-Javamail-via-JMS)
 ****
+#### Problems and questions
+In case of problems or questions contact me by [creating an issue](https://github.com/m-szalik/javamail/issues/new) on GitHub.
