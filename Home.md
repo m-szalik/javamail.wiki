@@ -27,8 +27,8 @@ Current version is **1.5.1**
 ##### You can choose Transport from:
 name | transport class | transport description
 ----|------|----
-filetxt | org.jsoftware.javamail.FileTxtTransport | Emails saved to files in text format (only headers, and text parts) 
-filemsg | org.jsoftware.javamail.FileMsgTransport  | Emails saved to files in mbox format
+[filetxt](https://github.com/m-szalik/javamail/blob/master/docs/email-example.txt) | org.jsoftware.javamail.FileTxtTransport | Emails saved to files in text format (only headers, and text parts) 
+[filemsg](https://github.com/m-szalik/javamail/blob/master/docs/email-example.msg) | org.jsoftware.javamail.FileMsgTransport  | Emails saved to files in mbox format
 nop | org.jsoftware.javamail.NopTransport  | No file is created, only message in logs.
 
 Set default transport in definition of your **javax.mail.Session** (property **mail.transport.protocol**).
