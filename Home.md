@@ -1,5 +1,5 @@
 ## JavaMail extensions project
-> It helps you to develop applications without any external SMTP servers. And you can still get your emails.
+> It helps you to develop applications without any external SMTP servers, and you can still get your emails.
 
 ### JavaMail extensions project contains two sub-projects
 * [for developers](#wiki-project-for-developers) - allows to save emails to files
