@@ -24,3 +24,10 @@ mail.smtpjms.validateFrom = true							# check or not if FROM is set
 mail.smtpjms.jmsQueue = jms/mailQueue						# JMS Queue to store emails - must be jms/mailQueue
 mail.smtpjms.jmsQueueConnectionFactory = jms/queueConnectionFactory		# JMS connection factory 
 ```
+
+## Additional mail headers
+| header | description | possible values | default value |
+----|------|----|----
+| X-Send-priority|JMS priority used when creating JMS message | "low", "high", "normal" or any numeric value between 0 and 9 | "normal" |
+| X-Send-expire | Time to live in milliseconds | numeric value | none = forever |
+
