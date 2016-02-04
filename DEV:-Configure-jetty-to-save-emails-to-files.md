@@ -11,7 +11,7 @@
        		<New class="org.eclipse.jetty.jndi.factories.MailSessionReference">
          		<Set name="properties">
            			<New class="java.util.Properties">
-           			    <Put name="mail.transport.protocol">txtfile</Put><!-- default tramsport set to "txtfile" -->
+           			    <Put name="mail.transport.protocol">txtfile</Put><!-- default transport set to "txtfile" --><!-- TODO: Should be "filetxt", not "txtfile"? -->
             			    <Put name="mail.files.path">target/email-messages</Put><!-- emails output folder -->
            			</New>
           		</Set>
