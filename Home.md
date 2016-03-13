@@ -11,7 +11,7 @@ Current version is **1.5.1**
 	<dependency>
 	   	<groupId>org.jsoftware</groupId>
 		<artifactId>javamail-file-transport</artifactId>
-		<version>1.5.1</version>
+		<version>1.5.5</version>
 	</dependency>
 ```
 ### Project for developers
