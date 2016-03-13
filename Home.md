@@ -6,7 +6,7 @@
 * [for production servers](#wiki-project-for-administrators--production-servers) - speeds up email sending process
 
 ### Version
-Current version is **1.5.1**
+Current version is **1.5.5**
 ```xml
 	<dependency>
 	   	<groupId>org.jsoftware</groupId>
